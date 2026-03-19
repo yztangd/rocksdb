@@ -1,0 +1,37 @@
+./FEAT_7.11/db_bench \
+  --benchmarks=fillrandom \
+  --num=1000000 \
+  --write_buffer_size=67108864 \
+  --max_write_buffer_number=3 \
+  --level0_slowdown_writes_trigger=2 \
+  --level0_stop_writes_trigger=3 \  
+  --max_background_jobs=1 \
+  --stats_interval_seconds=1 \
+  --duration=600 \
+  --key_size=16 \
+  --value_size=1000 \
+  --disable_wal=true \
+  --histogram=true \
+  --db=/tmp/test_db_try  2>&1 | tee test_try.log
+
+
+./FEAT_7.11/db_bench --benchmarks=fillrandom --num=1000000 --write_buffer_size=67108864 --max_write_buffer_number=3 --level0_slowdown_writes_trigger=2 --level0_stop_writes_trigger=3 --max_background_jobs=1 --stats_interval=1 --stats_interval_seconds=1 --duration=600 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test_db_try  2>&1 | tee test_try.log
+./FEAT_7.11/db_bench --benchmarks=fillrandom --num=100000000 --stats_interval=1 --stats_interval_seconds=1  --report_interval_seconds=1 --duration=3600 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test_db_try  2>&1 | tee test_try.log
+adoc指令:./../../FEAT_7.11/db_bench --benchmarks=fillrandom  --TEA_enable=true  --FEA_enable=true --num=100000000 --stats_interval=
+1 --stats_interval_seconds=1  --report_interval_seconds=1 --duration=3600 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test
+_db_try  2>&1 | tee adoc.log
+
+10000s:./FEAT_7.11/build/db_bench --benchmarks=fillrandom --duration=10000 --stats_interval=1 --stats_interval_seconds=1 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test_db_try  2>&1 | tee latency.log
+4个写入线程实验(看report.csv文件):./FEAT_7.11/build/db_bench --benchmarks=fillrandom --duration=3600 --threads=4 --stats_interval=1 --stats_interval_seconds=1  --report_interval_seconds=1 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test_db_try2  2>&1 | tee 4threads.log
+16个写入线程实验:./FEAT_7.11/build/db_bench --benchmarks=fillrandom --duration=3600 --stats_interval=1 --stats_interval_seconds=1  --report_interval_seconds=1 --key_size=16 --value_size=1000 --disable_wal=true --histogram=true --db=/tmp/test_db_try2  2>&1 | tee 4threads.log
+
+watch -n 1 "du -sh /tmp/test_db_try"
+/bin/bash "/home/td/dis/10/order.sh"
+
+ make -j $(nproc)
+ make  db_bench -j $(nproc) SNAPPY=1
+
+sudo dd if=/dev/zero of=/swapfile bs=1G count=4
+sudo chmod 600 /swapfile
+sudo mkswap /swapfile
+sudo swapon /swapfile

@@ -1,0 +1,85 @@
+RocksDB:    version 7.7.0
+Date:       Tue Apr 15 19:59:58 2025
+CPU:        16 * AMD Ryzen 7 PRO 4750U with Radeon Graphics
+CPUCache:   512 KB
+2025/04/15-19:59:59  ... thread 0: (109000,109000) ops and (108923.4,108923.4) ops/second in (1.000703,1.000703) seconds
+2025/04/15-20:00:05  ... thread 0: (83000,192000) ops and (12542.5,25202.8) ops/second in (6.617500,7.618203) seconds
+2025/04/15-20:00:19  ... thread 0: (64000,256000) ops and (4565.3,11831.6) ops/second in (14.018680,21.636883) seconds
+2025/04/15-20:00:26  ... thread 0: (128000,384000) ops and (18303.0,13412.4) ops/second in (6.993383,28.630266) seconds
+2025/04/15-20:00:40  ... thread 0: (64000,448000) ops and (4591.4,10524.0) ops/second in (13.939156,42.569422) seconds
+2025/04/15-20:00:48  ... thread 0: (128000,576000) ops and (17247.7,11522.1) ops/second in (7.421264,49.990686) seconds
+2025/04/15-20:01:03  ... thread 0: (64000,640000) ops and (4226.0,9825.8) ops/second in (15.144196,65.134882) seconds
+2025/04/15-20:01:10  ... thread 0: (128000,768000) ops and (17009.1,10569.7) ops/second in (7.525405,72.660287) seconds
+2025/04/15-20:01:25  ... thread 0: (64000,832000) ops and (4342.7,9519.7) ops/second in (14.737350,87.397637) seconds
+2025/04/15-20:01:33  ... thread 0: (128000,960000) ops and (16787.5,10102.9) ops/second in (7.624706,95.022343) seconds
+2025/04/15-20:01:48  ... thread 0: (64000,1024000) ops and (4141.1,9268.9) ops/second in (15.454806,110.477149) seconds
+2025/04/15-20:01:56  ... thread 0: (128000,1152000) ops and (16146.7,9729.4) ops/second in (7.927304,118.404453) seconds
+2025/04/15-20:02:13  ... thread 0: (64000,1216000) ops and (3890.4,9017.1) ops/second in (16.450619,134.855072) seconds
+2025/04/15-20:02:21  ... thread 0: (128000,1344000) ops and (16145.8,9412.9) ops/second in (7.927751,142.782823) seconds
+2025/04/15-20:02:37  ... thread 0: (64000,1408000) ops and (3987.8,8864.7) ops/second in (16.049009,158.831832) seconds
+2025/04/15-20:02:45  ... thread 0: (128000,1536000) ops and (15380.3,9189.1) ops/second in (8.322339,167.154171) seconds
+2025/04/15-20:06:00  ... thread 0: (64000,1600000) ops and (327.7,4414.5) ops/second in (195.290973,362.445144) seconds
+2025/04/15-20:06:07  ... thread 0: (128000,1728000) ops and (18386.2,4677.8) ops/second in (6.961746,369.406890) seconds
+2025/04/15-20:06:21  ... thread 0: (64000,1792000) ops and (4597.1,4674.8) ops/second in (13.921729,383.328619) seconds
+2025/04/15-20:06:28  ... thread 0: (128000,1920000) ops and (18251.3,4918.8) ops/second in (7.013193,390.341812) seconds
+2025/04/15-20:06:43  ... thread 0: (64000,1984000) ops and (4173.5,4890.6) ops/second in (15.334767,405.676579) seconds
+2025/04/15-20:06:51  ... thread 0: (128000,2112000) ops and (16590.8,5109.0) ops/second in (7.715098,413.391677) seconds
+2025/04/15-20:07:07  ... thread 0: (64000,2176000) ops and (4117.4,5073.0) ops/second in (15.543647,428.935324) seconds
+2025/04/15-20:07:15  ... thread 0: (128000,2304000) ops and (15735.9,5271.5) ops/second in (8.134241,437.069565) seconds
+2025/04/15-20:07:30  ... thread 0: (64000,2368000) ops and (4097.3,5231.0) ops/second in (15.620024,452.689589) seconds
+2025/04/15-20:07:38  ... thread 0: (128000,2496000) ops and (16166.0,5418.9) ops/second in (7.917848,460.607437) seconds
+2025/04/15-20:07:54  ... thread 0: (64000,2560000) ops and (3989.8,5370.8) ops/second in (16.040740,476.648177) seconds
+2025/04/15-20:08:02  ... thread 0: (128000,2688000) ops and (16162.2,5547.2) ops/second in (7.919692,484.567869) seconds
+2025/04/15-20:08:18  ... thread 0: (64000,2752000) ops and (4043.0,5499.6) ops/second in (15.829698,500.397567) seconds
+Set seed to 1744718398035340 because --seed was 0
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+Keys:       16 bytes each (+ 0 bytes user-defined timestamp)
+Values:     1000 bytes each (500 bytes after compression)
+Entries:    100000000
+Prefix:    0 bytes
+Keys per prefix:    0
+RawSize:    96893.3 MB (estimated)
+FileSize:   49209.6 MB (estimated)
+Write rate: 0 bytes/second
+Read rate: 0 ops/second
+Compression: Snappy
+Compression sampling rate: 0
+Memtablerep: SkipListFactory
+Perf Level: 1
+WARNING: Assertions are enabled; benchmarks unnecessarily slow
+------------------------------------------------
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+DB path: [/tmp/db_write_5MBs]
+fillrandom   :     257.197 micros/op 3888 ops/sec 740.727 seconds 2879999 operations;    3.8 MB/s
+Microseconds per write:
+Count: 2879999 Average: 257.1969  StdDev: 185270.45
+Min: 2  Median: 5.3899  Max: 239517033
+Percentiles: P50: 5.39 P75: 7.13 P99: 17.73 P99.9: 97.90 P99.99: 179.66
+------------------------------------------------------
+(       1,       2 ]      906   0.031%   0.031% 
+(       2,       3 ]    35381   1.229%   1.260% 
+(       3,       4 ]   309115  10.733%  11.993% ##
+(       4,       6 ]  1575072  54.690%  66.683% ###########
+(       6,      10 ]   850409  29.528%  96.211% ######
+(      10,      15 ]    76941   2.672%  98.883% #
+(      15,      22 ]     8642   0.300%  99.183% 
+(      22,      34 ]     2525   0.088%  99.271% 
+(      34,      51 ]     9678   0.336%  99.607% 
+(      51,      76 ]     5692   0.198%  99.804% 
+(      76,     110 ]     4281   0.149%  99.953% 
+(     110,     170 ]     1044   0.036%  99.989% 
+(     170,     250 ]      207   0.007%  99.996% 
+(     250,     380 ]       65   0.002%  99.999% 
+(     380,     580 ]        8   0.000%  99.999% 
+(     580,     870 ]        3   0.000%  99.999% 
+(    9900,   14000 ]        1   0.000%  99.999% 
+( 4300000, 6500000 ]        4   0.000%  99.999% 
+( 6500000, 9800000 ]       10   0.000%  99.999% 
+( 9800000, 14000000 ]        3   0.000% 100.000% 
+( 14000000, 22000000 ]       10   0.000% 100.000% 
+( 160000000, 250000000 ]        2   0.000% 100.000% 
+

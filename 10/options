@@ -1,0 +1,10 @@
+[Version]
+  rocksdb_version=7.7.0
+
+[DBOptions]
+  info_log_level=DEBUG_LEVEL
+  create_if_missing=true
+
+[CFOptions "default"]
+  write_buffer_size=67108864
+  use_existing_db=false

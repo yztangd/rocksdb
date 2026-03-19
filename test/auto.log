@@ -1,0 +1,55 @@
+Set seed to 1744447315565686 because --seed was 0
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+Keys:       16 bytes each (+ 0 bytes user-defined timestamp)
+Values:     1000 bytes each (500 bytes after compression)
+Entries:    10000000
+Prefix:    0 bytes
+Keys per prefix:    0
+RawSize:    9689.3 MB (estimated)
+FileSize:   4921.0 MB (estimated)
+Write rate: 0 bytes/second
+Read rate: 0 ops/second
+Compression: Snappy
+Compression sampling rate: 0
+Memtablerep: SkipListFactory
+Perf Level: 1
+------------------------------------------------
+Initializing RocksDB Options from the specified file
+Initializing RocksDB Options from command-line flags
+Integrated BlobDB: blob cache disabled
+DB path: [/tmp/rocksdb_auto]
+fillrandom   :      32.358 micros/op 30904 ops/sec 323.582 seconds 10000000 operations;   29.9 MB/s
+Microseconds per write:
+Count: 10000000 Average: 32.3582  StdDev: 2200.63
+Min: 8  Median: 13.8488  Max: 4922319
+Percentiles: P50: 13.85 P75: 18.46 P99: 241.24 P99.9: 2476.27 P99.99: 2860.39
+------------------------------------------------------
+(       6,      10 ]  1119565  11.196%  11.196% ##
+(      10,      15 ]  5041097  50.411%  61.607% ##########
+(      15,      22 ]  2709027  27.090%  88.697% #####
+(      22,      34 ]   708757   7.088%  95.784% #
+(      34,      51 ]   144806   1.448%  97.233% 
+(      51,      76 ]    92985   0.930%  98.162% 
+(      76,     110 ]    39972   0.400%  98.562% 
+(     110,     170 ]    36101   0.361%  98.923% 
+(     170,     250 ]     8636   0.086%  99.009% 
+(     250,     380 ]     1657   0.017%  99.026% 
+(     380,     580 ]      208   0.002%  99.028% 
+(     580,     870 ]      114   0.001%  99.029% 
+(     870,    1300 ]    67782   0.678%  99.707% 
+(    1300,    1900 ]     5791   0.058%  99.765% 
+(    1900,    2900 ]    23430   0.234%  99.999% 
+(    2900,    4400 ]       25   0.000% 100.000% 
+(    4400,    6600 ]       15   0.000% 100.000% 
+(    6600,    9900 ]        8   0.000% 100.000% 
+(    9900,   14000 ]        4   0.000% 100.000% 
+(   14000,   22000 ]        6   0.000% 100.000% 
+(   22000,   33000 ]        4   0.000% 100.000% 
+(   33000,   50000 ]        3   0.000% 100.000% 
+(   50000,   75000 ]        3   0.000% 100.000% 
+( 1900000, 2900000 ]        2   0.000% 100.000% 
+( 2900000, 4300000 ]        1   0.000% 100.000% 
+( 4300000, 6500000 ]        1   0.000% 100.000% 
+

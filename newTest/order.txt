@@ -1,0 +1,79 @@
+./db_bench --benchmarks=fillrandom \
+  --num=100000000 \
+  --write_buffer_size=67108864 \
+  --max_write_buffer_number=3 \
+  --level0_slowdown_writes_trigger=20 \
+  --level0_stop_writes_trigger=24 \
+  --max_background_jobs=1 \
+  --stats_interval=1 \
+  --stats_interval_seconds=1 \
+  --duration=600 \
+  --key_size=16 \
+  --value_size=1000 \
+  --disable_wal=true \
+  --histogram=true \
+  --report_interval_seconds=1 \
+  --db=/tmp/db_write_nolimit \
+  2>&1 | tee log_nolimit.txt
+
+
+./db_bench --benchmarks=fillrandom \
+  --num=100000000 \
+  --write_buffer_size=67108864 \
+  --max_write_buffer_number=3 \
+  --level0_slowdown_writes_trigger=20 \
+  --level0_stop_writes_trigger=24 \
+  --max_background_jobs=1 \
+  --rate_limiter_bytes_per_sec=5242880 \
+  --stats_interval=1 \
+  --stats_interval_seconds=1 \
+  --duration=600 \
+  --key_size=16 \
+  --value_size=1000 \
+  --disable_wal=true \
+  --histogram=true \
+  --report_interval_seconds=1 \
+  --db=/tmp/db_write_5MBs \
+  2>&1 | tee log_5MBs.txt
+
+
+
+./db_bench --benchmarks=fillrandom \
+  --num=100000000 \
+  --write_buffer_size=67108864 \
+  --max_write_buffer_number=3 \
+  --level0_slowdown_writes_trigger=20 \
+  --level0_stop_writes_trigger=24 \
+  --max_background_jobs=1 \
+  --rate_limiter_bytes_per_sec=31457280 \
+  --stats_interval=1 \
+  --stats_interval_seconds=1 \
+  --duration=600 \
+  --key_size=16 \
+  --value_size=1000 \
+  --disable_wal=true \
+  --histogram=true \
+  --report_interval_seconds=1 \
+  --db=/tmp/db_write_30MBs \
+  2>&1 | tee log_30MBs.txt
+
+
+./db_bench --benchmarks=fillrandom \
+  --num=100000000 \
+  --write_buffer_size=67108864 \
+  --max_write_buffer_number=3 \
+  --level0_slowdown_writes_trigger=20 \
+  --level0_stop_writes_trigger=24 \
+  --max_background_jobs=1 \
+  --rate_limiter_bytes_per_sec=15728640 \
+  --stats_interval=1 \
+  --stats_interval_seconds=1 \
+  --duration=600 \
+  --key_size=16 \
+  --value_size=1000 \
+  --disable_wal=true \
+  --histogram=true \
+  --report_interval_seconds=1 \
+  --db=/tmp/db_write_15MBs \
+  2>&1 | tee log_15MBs.txt
+
